@@ -220,3 +220,6 @@ Re-generate target day/activity only       Re-generate full itinerary structure
 
 >Calendar Export ([calendar_export.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/calendar_export.py))
 .Uses Python's datetime module and a custom .ics builder to export calendar events.
+
+>Sample Data ([data](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/tree/main/data) / sample_destinations.csv)
+. Uses CSV data (processed via Pandas) for optional destination quick-picks.
