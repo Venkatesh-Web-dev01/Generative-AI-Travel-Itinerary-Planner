@@ -219,3 +219,5 @@ Re-generate target day/activity only       Re-generate full itinerary structure
 .How Python Is Used Across the Project
 >Web App & Session State ([app.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/app.py))
 .Built with Streamlit to handle the UI, user inputs, chat refinements, and session state.
+
+>AI Generation & Refinement ([itinerary_generator.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/itinerary_generator.py))
