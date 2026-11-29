@@ -1,11 +1,3 @@
-# ✈️ Generative AI Travel Itinerary Planner
-
-A Streamlit web app that turns a destination, budget, trip duration, and a
-few preferences into a detailed, day-by-day travel itinerary — complete with
-activities, food recommendations, transportation logistics, and a budget
-breakdown. Refine the plan through a natural-language chat interface, then
-export it as a PDF or a calendar (`.ics`) file.
-
 <div align="center">
 
 # ✈️ Generative AI Travel Itinerary Planner
