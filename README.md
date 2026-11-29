@@ -225,3 +225,6 @@ Re-generate target day/activity only       Re-generate full itinerary structure
 
 >PDF Export ([pdf_export.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/pdf_export.py))
 .Uses ReportLab to create downloadable PDF itineraries.
+
+>Calendar Export ([calendar_export.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/calendar_export.py))
+.Uses Python's datetime module and a custom .ics builder to export calendar events.
