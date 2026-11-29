@@ -223,4 +223,5 @@ Re-generate target day/activity only       Re-generate full itinerary structure
 >AI Generation & Refinement ([itinerary_generator.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/itinerary_generator.py))
 .Connects to the Google Gemini API (google-genai SDK) to generate/edit itineraries and provides an offline fallback generator.
 
->
+>PDF Export ([pdf_export.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/pdf_export.py))
+.Uses ReportLab to create downloadable PDF itineraries.
