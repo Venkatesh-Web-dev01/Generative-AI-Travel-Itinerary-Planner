@@ -215,3 +215,6 @@ Re-generate target day/activity only       Re-generate full itinerary structure
                        │
                        ▼
         [ Update Streamlit Session State ]
+
+.How Python Is Used Across the Project
+
