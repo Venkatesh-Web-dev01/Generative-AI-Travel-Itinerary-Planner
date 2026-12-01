@@ -94,15 +94,6 @@ pip install -r requirements.txt
 
 
 
-2. **Enter it in the app:**
-   - Paste your key into the "Gemini API Key" field in the sidebar (masked,
-     never written to disk or hard-coded into the source).
-
-Get a Gemini API key from [Google AI Studio](https://aistudio.google.com/).
-
-If no key is available from either source, the app automatically switches
-to an **offline demo generator** so the full workflow (itinerary, chat edits,
-PDF, calendar) can still be tested without internet access or a key.
 
 ## Example Trip
 
