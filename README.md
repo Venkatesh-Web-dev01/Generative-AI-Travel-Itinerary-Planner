@@ -127,43 +127,6 @@ sidebar — it is not required for the app to function.
 
 An intelligent, Streamlit-based web application that transforms basic travel parameters into comprehensive, day-by-day itineraries. Powered by the Google Gemini API, this tool generates personalized schedules, manages budgets, and allows users to refine their plans via a natural-language chat interface before exporting them to PDF or a Calendar app.
 
-[ User Input Form / Quick-Pick ]
-               │
-               ▼
-   [ Streamlit Session State ] ──(Pushes Inputs)──► [ Gemini API Prompt Builder ]
-                                                              │
-                                                              ▼
-   [ Session State (Itinerary) ] ◄──(Structured JSON/Text)── [ Gemini API Response ]
-               │
-    ┌──────────┼─────────────────────────┐
-    ▼          ▼                         ▼
-[ UI View ]  [ AI Chat Refinement Loop ]  [ Export Engine ]
-               │                          ├──► PDF Export (ReportLab/fpdf)
-               ▼                          └──► Calendar Export (.ics)
-    [ Selective State Update ]
-
-    Natural Language Refinement Decision Tree
-
-    [ User Sends Chat Message ]
-            │
-            ▼
-[ Parse Intent via Gemini ]
-            │
-    ┌───────┴──────────────────────────────────┐
-    ▼                                          ▼
-[ Partial Change ]                         [ Global Change ]
-(e.g., "Swap dinner on Day 2")             (e.g., "Cut total budget by 30%")
-    │                                          │
-    ▼                                          ▼
-Re-generate target day/activity only       Re-generate full itinerary structure
-    │                                          │
-    └──────────────────┬───────────────────────┘
-                       ▼
-             [ Update Budget Summary ]
-                       │
-                       ▼
-        [ Update Streamlit Session State ]
-
 .How Python Is Used Across the Project
 >Web App & Session State ([app.py](https://github.com/Venkatesh-Web-dev01/Generative-AI-Travel-Itinerary-Planner/blob/main/app.py))
 .Built with Streamlit to handle the UI, user inputs, chat refinements, and session state.
