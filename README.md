@@ -165,8 +165,6 @@ Goa,India,"Beaches, Nightlife, Seafood",4,7000
 An intelligent, Streamlit-based web application that transforms basic travel parameters into comprehensive, day-by-day itineraries. Powered by the Google Gemini API, this tool generates personalized schedules, manages budgets, and allows users to refine their plans via a natural-language chat interface before exporting them to PDF or a Calendar app.
 
 
-* **Dynamic Generation:** Creates detailed morning, afternoon, and evening schedules with food and transport recommendations.
-* **Conversational Refinement:** Chat directly with the AI to tweak specific days or activities without regenerating the entire trip.
 * **Smart Budgeting:** Automatically calculates estimated costs and flags if the itinerary exceeds the user's budget.
 * **Export Ready:** Generate professional PDFs (via ReportLab) or `.ics` calendar files seamlessly.
 * **Resilient Architecture:** Built-in offline fallback mode ensures the app functions perfectly for demos even without a Gemini API key.
