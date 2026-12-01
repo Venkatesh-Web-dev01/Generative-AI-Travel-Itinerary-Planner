@@ -115,14 +115,6 @@ recommendations, transportation, a route summary, and a daily estimated
 cost — followed by a full budget summary and travel tips.
 
 
-## Data Format (`data/sample_destinations.csv`)
-
-Used only to power the optional "Popular destination" dropdown in the
-sidebar — it is not required for the app to function.
-
-
-### Alternative README Content
-
 # 🗺️ AI Travel Itinerary Planner & Assistant
 
 An intelligent, Streamlit-based web application that transforms basic travel parameters into comprehensive, day-by-day itineraries. Powered by the Google Gemini API, this tool generates personalized schedules, manages budgets, and allows users to refine their plans via a natural-language chat interface before exporting them to PDF or a Calendar app.
