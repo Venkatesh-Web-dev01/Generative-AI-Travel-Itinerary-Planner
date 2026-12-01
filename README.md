@@ -92,18 +92,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## API Key Setup
 
-You have two options:
-
-1. **`.env` file (recommended for local development):**
-   - Copy `.env.example` to `.env`.
-   - Fill in your key:
-     ```
-     GOOGLE_API_KEY=your_gemini_api_key
-     ```
-   - (Optional) set `GEMINI_MODEL` to use a different Gemini model — defaults
-     to `gemini-2.5-flash`.
 
 2. **Enter it in the app:**
    - Paste your key into the "Gemini API Key" field in the sidebar (masked,
