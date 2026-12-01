@@ -114,18 +114,6 @@ After clicking **🪄 Generate My Itinerary**, you'll see a day-by-day plan
 recommendations, transportation, a route summary, and a daily estimated
 cost — followed by a full budget summary and travel tips.
 
-Then try chatting below the itinerary:
-
-```
-You:  Make day 2 less packed.
-AI:   I lightened Day 2 by replacing the evening activity with free time.
-
-You:  Add more food spots.
-AI:   I added an extra local food recommendation to the day's plan.
-
-You:  Reduce the budget to 20,000.
-AI:   I swapped in lower-cost alternatives across the itinerary to reduce the overall budget.
-```
 
 ## Data Format (`data/sample_destinations.csv`)
 
