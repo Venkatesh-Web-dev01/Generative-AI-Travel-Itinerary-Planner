@@ -120,11 +120,6 @@ cost — followed by a full budget summary and travel tips.
 Used only to power the optional "Popular destination" dropdown in the
 sidebar — it is not required for the app to function.
 
-```csv
-destination,country,famous_for,suggested_duration_days,typical_daily_budget_inr
-Hyderabad,India,"Historical places, Food, Pearls",4,6000
-Goa,India,"Beaches, Nightlife, Seafood",4,7000
-``
 
 ### Alternative README Content
 
